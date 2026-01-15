@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    color: white;
+    font-family: "DM Sans", monospace;
+}
+
+.section {
+    background-color: #1f1346;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.section_container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    width: 1080px;
+}
+
+.section_container__title {
+    margin-top: 30px;
+}
+
+.section_container__title-text {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.section_container__cards {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.section_container__cards-card {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: #2f1c67;
+    padding: 20px;
+}
+
+.section_container__cards-card__image {
+    width: min-content;
+    padding: 5px;
+}
+
+.section_container__cards-card__title {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.section_container__cards-card__text {
+    font-size: 13px;
+}
+
+.section_container__cards-card__image, .section_container__start {
+    background-color: #673ce3;
+}
+
+.section_container__start {
+    font-weight: bold;
+    padding: 5px 20px;
+    margin-bottom: 40px;
+}
+
+
+
+
